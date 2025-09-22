@@ -1,0 +1,17 @@
+header {
+    padding: 2rem $gutter;
+    h1 {font-size: 2rem;}
+}
+nav {
+  ul {
+    display: flex;
+    justify-content: flex-start;
+    column-gap: $gutter;
+  }
+  ul li a {
+    margin: 10px 0;
+  }
+  ul li a:hover {
+    text-decoration: underline 2px $primaryColor;
+  } // end hover
+} // end nav
